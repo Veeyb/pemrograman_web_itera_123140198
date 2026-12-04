@@ -12,9 +12,7 @@
 - **Jam Digital & Tema:** Jam *real-time* dan tombol *toggle* Dark/Light mode.
 
 ## Screenshot Antarmuka
-> Buka `index.html` di browser, lalu ambil screenshot antarmuka yang sudah jadi dan simpan sebagai `screenshot.png` di folder ini.
-
-![Screenshot StudentDash](screenshot.png)
+![Screenshot StudentDash](sstampilan.png)
 
 ## Daftar Fitur ES6+ & Baris Kode (`app.js`)
 1. **`let` dan `const`:** Digunakan secara konsisten di seluruh `app.js` (contoh: `const newItem` pada baris 169, `const filtered` pada baris 231, `const res` pada baris 291).
