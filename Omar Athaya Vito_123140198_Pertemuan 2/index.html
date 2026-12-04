@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudentDash — Personal Dashboard Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Slim Left Sidebar (Penpot nav) -->
+    <aside class="sidebar" aria-label="Navigasi Utama">
+      <div class="sidebar-brand" title="StudentDash">
+        <span class="brand-dot"></span>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-filter="all" title="Semua Item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+        </button>
+        <button class="nav-btn" data-filter="Tugas" title="Daftar Tugas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 11l3 3L22 4" />
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+          </svg>
+        </button>
+        <button class="nav-btn" data-filter="Catatan" title="Catatan Kuliah">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
+          </svg>
+        </button>
+        <button class="nav-btn" data-filter="Ujian" title="Jadwal Ujian">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="nav-btn" title="Ganti Tema (Dark / Light)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <!-- Top Bar (Penpot top_bar + profile) -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="app-title">StudentDash</h1>
+          <span class="badge-campus">ITERA • Lampung Selatan</span>
+        </div>
+        <div class="topbar-right">
+          <div class="clock-pill" id="liveClock">--:--:--</div>
+          <div class="profile-chip">
+            <div class="avatar">M</div>
+            <span class="profile-name">Mahasiswa</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dashboard Grid -->
+      <main class="dashboard-grid">
+        <!-- Alert / Quote Banner -->
+        <section class="card quote-banner span-2" aria-label="Kutipan Harian">
+          <div class="quote-content">
+            <span class="quote-tag">INSPIRASI HARI INI</span>
+            <p id="quoteText" class="quote-text">Memuat kutipan motivasi...</p>
+            <span id="quoteAuthor" class="quote-author"></span>
+          </div>
+          <button id="refreshQuoteBtn" class="btn-ghost" title="Muat Kutipan Baru">↻ Baru</button>
+        </section>
+
+        <!-- Weather Widget (Open-Meteo ITERA) -->
+        <section class="card weather-card" aria-label="Cuaca Kampus ITERA">
+          <div class="card-header">
+            <h2>Cuaca Kampus</h2>
+            <span class="muted-label" id="weatherDate">--</span>
+          </div>
+          <div class="weather-body">
+            <div class="weather-temp" id="weatherTemp">--°C</div>
+            <div class="weather-meta">
+              <div id="weatherDesc" class="weather-desc">Memuat cuaca...</div>
+              <div id="weatherWind" class="muted-label">Angin: -- km/h</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Stats Row -->
+        <section class="stats-row span-3" aria-label="Ringkasan Produktivitas">
+          <div class="card stat-card">
+            <span class="stat-label">Total Tugas &amp; Catatan</span>
+            <strong class="stat-value" id="statTotal">0</strong>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Selesai</span>
+            <strong class="stat-value accent" id="statDone">0</strong>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Belum Selesai</span>
+            <strong class="stat-value" id="statPending">0</strong>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Mata Kuliah Aktif</span>
+            <strong class="stat-value" id="statClasses">0</strong>
+          </div>
+        </section>
+
+        <!-- Left/Center Column: Task & Notes Manager -->
+        <section class="card tasks-section span-2" aria-label="Daftar Tugas dan Catatan">
+          <div class="card-header">
+            <div>
+              <h2>Tugas &amp; Catatan Kuliah</h2>
+              <p class="muted-label">Kelola tugas, catatan, dan jadwal ujianmu</p>
+            </div>
+            <div class="header-actions">
+              <input type="search" id="searchInput" class="input-search" placeholder="Cari tugas..." />
+              <button id="syncSampleBtn" class="btn-ghost" title="Ambil contoh tugas dari API">Sync API</button>
+            </div>
+          </div>
+
+          <!-- Add Task Form -->
+          <form id="taskForm" class="task-form">
+            <input type="text" id="taskTitle" class="input-field" placeholder="Tambah tugas atau catatan baru..." required />
+            <select id="taskCategory" class="input-select">
+              <option value="Tugas">Tugas</option>
+              <option value="Catatan">Catatan</option>
+              <option value="Ujian">Ujian</option>
+            </select>
+            <input type="date" id="taskDue" class="input-date" />
+            <button type="submit" class="btn-primary">+ Tambah</button>
+          </form>
+
+          <!-- Task List -->
+          <ul id="taskList" class="task-list"></ul>
+        </section>
+
+        <!-- Right Column: Jadwal Kuliah (Class Schedule) -->
+        <section class="card schedule-section" aria-label="Jadwal Kuliah">
+          <div class="card-header">
+            <div>
+              <h2>Jadwal Kuliah</h2>
+              <p class="muted-label">Minggu ini</p>
+            </div>
+            <button id="openScheduleModalBtn" class="btn-primary btn-sm">+ Jadwal</button>
+          </div>
+          <ul id="scheduleList" class="schedule-list"></ul>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal Edit Tugas -->
+  <div id="editModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="editModalTitle">Edit Item</h3>
+        <button id="closeEditModal" class="btn-icon" aria-label="Tutup">✕</button>
+      </div>
+      <form id="editTaskForm" class="modal-form">
+        <input type="hidden" id="editTaskId" />
+        <label class="form-label">
+          Judul
+          <input type="text" id="editTaskTitle" class="input-field" required />
+        </label>
+        <label class="form-label">
+          Kategori
+          <select id="editTaskCategory" class="input-select">
+            <option value="Tugas">Tugas</option>
+            <option value="Catatan">Catatan</option>
+            <option value="Ujian">Ujian</option>
+          </select>
+        </label>
+        <label class="form-label">
+          Tenggat Waktu
+          <input type="date" id="editTaskDue" class="input-date" />
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="cancelEditBtn" class="btn-ghost">Batal</button>
+          <button type="submit" class="btn-primary">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Tambah/Edit Jadwal Kuliah -->
+  <div id="scheduleModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="scheduleModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="scheduleModalTitle">Tambah Jadwal Kuliah</h3>
+        <button id="closeScheduleModal" class="btn-icon" aria-label="Tutup">✕</button>
+      </div>
+      <form id="scheduleForm" class="modal-form">
+        <input type="hidden" id="scheduleId" />
+        <label class="form-label">
+          Mata Kuliah
+          <input type="text" id="scheduleCourse" class="input-field" placeholder="Contoh: Pemrograman Web" required />
+        </label>
+        <label class="form-label">
+          Hari
+          <select id="scheduleDay" class="input-select">
+            <option value="Senin">Senin</option>
+            <option value="Selasa">Selasa</option>
+            <option value="Rabu">Rabu</option>
+            <option value="Kamis">Kamis</option>
+            <option value="Jumat">Jumat</option>
+          </select>
+        </label>
+        <label class="form-label">
+          Jam &amp; Ruang
+          <input type="text" id="scheduleTime" class="input-field" placeholder="08:00 - 10:00 • GK2-301" required />
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="cancelScheduleBtn" class="btn-ghost">Batal</button>
+          <button type="submit" class="btn-primary">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
