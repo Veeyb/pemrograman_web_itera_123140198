@@ -37,5 +37,5 @@ npm test
 
 ## Screenshot Antarmuka & Hasil Testing
 
-(ss_npm_test.png)
-(ss_tampilan_antarmuka.png)
+![](ss_npm_test.png)
+![](ss_tampilan_antarmuka.png)
