@@ -1,0 +1,66 @@
+.stats-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stats-page__header h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.4rem;
+  color: var(--text-primary);
+}
+
+.stats-page__header p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.stat-card__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.stat-card__value {
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.stat-card__percent {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.stat-card--milik {
+  border-top: 4px solid #16a34a;
+}
+
+.stat-card--baca {
+  border-top: 4px solid #2563eb;
+}
+
+.stat-card--beli {
+  border-top: 4px solid #d97706;
+}
+
+.stat-card--total {
+  border-top: 4px solid var(--accent);
+}
