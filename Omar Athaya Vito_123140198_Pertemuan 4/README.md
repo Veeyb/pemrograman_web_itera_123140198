@@ -40,6 +40,6 @@ python main.py
 ## Screenshot Bukti Eksekusi Program
 
 
-- **Soal 1 (`tugas1_bmi.py`)**: []*(t1.png)*
-- **Soal 2 (`tugas2_nilai_mahasiswa.py`)**: []*(t2.png)*
-- **Soal 3 (`main.py`)**: []*(main.png)*
+- **Soal 1 (`tugas1_bmi.py`)**: ![]*(t1.png)*
+- **Soal 2 (`tugas2_nilai_mahasiswa.py`)**: ![]*(t2.png)*
+- **Soal 3 (`main.py`)**: ![]*(main.png)*
