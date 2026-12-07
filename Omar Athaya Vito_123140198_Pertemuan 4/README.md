@@ -1,4 +1,4 @@
-# Tugas Pertemuan 4 - Pemrograman Web (Python)
+# Tugas Pertemuan 4 
 
 ## Identitas Mahasiswa
 - **Nama**: Omar Athaya Vito
@@ -43,7 +43,7 @@ python main.py
 - **Soal 1 (`tugas1_bmi.py`)**:
 
    ![Screenshot Tugas 1](t1.png)
-   
+
 - **Soal 2 (`tugas2_nilai_mahasiswa.py`)**:
 
    ![Screenshot Tugas 2](t2.png)

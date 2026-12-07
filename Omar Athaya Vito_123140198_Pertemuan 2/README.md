@@ -2,6 +2,10 @@
 
 **StudentDash** adalah aplikasi *personal dashboard* interaktif berbasis web yang dirancang khusus untuk membantu produktivitas mahasiswa sehari-hari. Desain antarmuka mengacu pada referensi Penpot (`Dash (dark)` dan `Dash (light)`) dengan tata letak *bento grid*, palet warna gelap (`#141416`, `#1c1d20`, `#31efb8`), serta dukungan mode terang (*light mode*).
 
+## Identitas Mahasiswa
+- **Nama Lengkap**: Omar Athaya Vito
+- **NIM**: 123140198
+
 ## Fitur Utama
 - **Manajemen Tugas & Catatan (CRUD):** Tambah, edit, tandai selesai, filter berdasarkan kategori (*Tugas*, *Catatan*, *Ujian*), cari, dan hapus item.
 - **Jadwal Kuliah (CRUD):** Kelola jadwal mata kuliah mingguan beserta hari, jam, dan ruang kelas.

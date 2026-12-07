@@ -3,7 +3,7 @@
 ## Identitas Mahasiswa
 - **Nama Lengkap**: Omar Athaya Vito
 - **NIM**: 123140198
-- **Kelas Praktikum**: Pemrograman Web (PAW)
+- **Kelas Praktikum**: PAW RB
 
 ## Deskripsi Program
 Program ini merupakan sistem manajemen perpustakaan sederhana berbasis *Object-Oriented Programming* (OOP) menggunakan Python. Program dibagi menjadi tiga modul utama:

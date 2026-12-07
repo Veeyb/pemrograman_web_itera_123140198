@@ -1,6 +1,11 @@
+
 # Aplikasi Manajemen Buku Pribadi
 
 Aplikasi web berbasis React untuk mencatat, mengelola, memfilter, dan memantau statistik koleksi buku pribadi (dimiliki, sedang dibaca, dan ingin dibeli) dengan penyimpanan di `localStorage`.
+
+## Identitas Mahasiswa
+- **Nama Lengkap**: Omar Athaya Vito
+- **NIM**: 123140198
 
 ## Fitur Utama
 
