@@ -41,8 +41,8 @@ python main.py
 
 
 - **Soal 1 (`tugas1_bmi.py`)**:
-![](t1.png)
+   ![Screenshot Tugas 1](t1.png)
 - **Soal 2 (`tugas2_nilai_mahasiswa.py`)**:
-![](t2.png)
+   ![Screenshot Tugas 2](t2.png)
 - **Soal 3 (`main.py`)**:
-![](main.png)
+   ![Screenshot Main](main.png)
