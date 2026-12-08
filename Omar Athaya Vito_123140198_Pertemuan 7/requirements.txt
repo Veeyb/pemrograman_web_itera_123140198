@@ -1,0 +1,9 @@
+pyramid
+waitress
+SQLAlchemy
+alembic
+marshmallow
+psycopg2-binary
+python-dotenv
+pytest
+webtest
