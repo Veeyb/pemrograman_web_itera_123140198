@@ -6,11 +6,30 @@ __pycache__/
 *.so
 .Python
 env/
+env*/
 venv/
 .venv/
+*.egg
+*.egg-info
+build/
+dist/
+.tox/
+.coverage
+coverage.xml
+coverage
+nosetests.xml
+*.sqlite
+*~
+tmp/
+Data.fs*
+test
 
 # IDE & OS
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
+.*.sw?
+.sw?
 .DS_Store
 Thumbs.db
