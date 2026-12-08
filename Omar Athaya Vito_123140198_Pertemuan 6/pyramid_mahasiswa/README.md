@@ -57,7 +57,6 @@ Aplikasi web RESTful API berbasis **Pyramid Framework** dan **PostgreSQL** mengg
 - `DELETE /api/matakuliah/{id}` — Menghapus data matakuliah
 
 ## Bukti Pengujian (Screenshot)
-Tambahkan tangkapan layar hasil eksekusi pengujian cURL / Postman untuk seluruh endpoint di bawah ini (simpan gambar di folder `screenshots/`):
 
 ### 1. Endpoint Mahasiswa
 
