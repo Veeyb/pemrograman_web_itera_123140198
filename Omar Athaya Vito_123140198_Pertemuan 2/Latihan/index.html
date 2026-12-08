@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latihan Async Programming - Pertemuan 2</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    h1 { margin-bottom: 1.5rem; }
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+    button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    input {
+      padding: 0.5rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      width: 260px;
+    }
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 0.75rem;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+    }
+    .error-box {
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 0.75rem;
+      border-radius: 6px;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Latihan Async Programming (Pertemuan 2)</h1>
+
+  <!-- 1 & 3. Multi-endpoint Fetch + Loading State -->
+  <section class="card">
+    <h2>1 &amp; 3. Multi-Endpoint Fetch &amp; Loading State</h2>
+    <button id="btn-multi">Fetch Users &amp; Posts</button>
+    <p id="multi-status">Siap.</p>
+    <pre id="multi-output">-</pre>
+  </section>
+
+  <!-- 2 & 4. Retry Exponential Backoff + Error Boundary -->
+  <section class="card">
+    <h2>2 &amp; 4. Retry (Exponential Backoff) &amp; Error Boundary</h2>
+    <button id="btn-retry-ok">Simulasi Sukses</button>
+    <button id="btn-retry-fail">Simulasi Gagal (Error Boundary)</button>
+    <div id="retry-output"></div>
+  </section>
+
+  <!-- 5. Pagination dengan async/await -->
+  <section class="card">
+    <h2>5. Pagination dengan Async/Await</h2>
+    <button id="btn-prev">Prev</button>
+    <span id="page-info">Halaman 1</span>
+    <button id="btn-next">Next</button>
+    <pre id="page-output">-</pre>
+  </section>
+
+  <!-- 6. Debounced Search -->
+  <section class="card">
+    <h2>6. Debounced Search dengan Async API</h2>
+    <input id="search-input" type="text" placeholder="Cari judul post..." />
+    <p id="search-status">Ketik untuk mencari...</p>
+    <pre id="search-output">-</pre>
+  </section>
+
+  <script src="latihan_async.js"></script>
+</body>
+</html>
