@@ -36,3 +36,10 @@ pserve development.ini --reload
 ```bash
 pytest -v
 ```
+
+## Menjalankan Frontend React (Bonus)
+```bash
+cd frontend
+npm install
+npm run dev
+```
