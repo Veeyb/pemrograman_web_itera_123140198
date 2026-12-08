@@ -1,9 +1,8 @@
 # Aplikasi RESTful API Manajemen Mahasiswa & Matakuliah (Pyramid Framework)
 
-**Identitas Praktikan:**
 - **Nama:** Omar Athaya Vito
 - **NIM:** 123140198
-- **Pertemuan:** 6 — Pyramid Framework
+- **Kelas Praktikum:** RB
 
 ## Deskripsi Singkat
 Aplikasi web RESTful API berbasis **Pyramid Framework** dan **PostgreSQL** menggunakan **SQLAlchemy ORM** serta **Alembic** untuk migrasi skema database. Aplikasi ini menyediakan operasi CRUD lengkap untuk manajemen data **Mahasiswa** (`/api/mahasiswa`) dan **Matakuliah** (`/api/matakuliah`).
@@ -56,3 +55,14 @@ Aplikasi web RESTful API berbasis **Pyramid Framework** dan **PostgreSQL** mengg
 - `POST /api/matakuliah` — Menambahkan matakuliah baru (validasi field wajib `kode_mk`, `nama_mk`, `sks`, `semester`, serta `sks > 0` dan `semester > 0` -> 400 jika tidak valid)
 - `PUT /api/matakuliah/{id}` — Memperbarui data matakuliah
 - `DELETE /api/matakuliah/{id}` — Menghapus data matakuliah
+
+## Bukti Pengujian (Screenshot)
+Tambahkan tangkapan layar hasil eksekusi pengujian cURL / Postman untuk seluruh endpoint di bawah ini (simpan gambar di folder `screenshots/`):
+
+### 1. Endpoint Mahasiswa
+
+![Screenshot](mahasiswa.png)
+
+### 2. Endpoint Matakuliah
+
+![Screenshot](matakuliah.png)
